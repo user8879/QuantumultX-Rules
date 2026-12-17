@@ -1,0 +1,14 @@
+# NAME: Meta Muse
+# UPDATED: 2026-12-18
+# Quantumult X native filter; default policy: proxy
+# Core service and cloud VM
+host-suffix, muse.ai, proxy
+host-suffix, metaaivm.com, proxy
+host-suffix, metaaiusercontent.com, proxy
+host-suffix, meta.ai, proxy
+# Shared Meta account and API endpoints
+host-suffix, auth.meta.com, proxy
+host-suffix, accountscenter.meta.com, proxy
+host, graph.facebook.com, proxy
+# Shared Meta CDN (may also match other Meta apps)
+host-suffix, fbcdn.net, proxy
